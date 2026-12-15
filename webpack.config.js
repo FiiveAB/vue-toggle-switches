@@ -12,7 +12,8 @@ module.exports = {
     filename: 'vue-switches.min.js',
     library: 'switches',
     libraryTarget: 'umd',
-    umdNamedDefine: true
+    umdNamedDefine: true,
+    globalObject: 'this'
   },
   module: {
     rules: [
